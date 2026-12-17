@@ -9,6 +9,7 @@ cask "yappa" do
 
   depends_on macos: ">= :tahoe"
   depends_on arch: :arm64
+  conflicts_with cask: "yappa@beta"
 
   app "Yappa.app"
   binary "#{appdir}/Yappa.app/Contents/MacOS/yappa"
