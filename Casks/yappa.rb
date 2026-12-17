@@ -4,11 +4,12 @@ cask "yappa" do
 
   url "https://github.com/graduationlabs/yappa-mac/releases/download/v#{version}/Yappa-v#{version}-arm64.zip"
   name "Yappa"
-  desc "Local-first dictation for macOS"
+  desc "Local-first dictation"
   homepage "https://github.com/graduationlabs/yappa-mac"
 
-  depends_on macos: ">= :tahoe"
+  conflicts_with cask: "yappa@beta"
   depends_on arch: :arm64
+  depends_on macos: :tahoe
 
   app "Yappa.app"
   binary "#{appdir}/Yappa.app/Contents/MacOS/yappa"
